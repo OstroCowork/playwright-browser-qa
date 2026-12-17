@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "type": "mcp",
+  "slug": "playwright-browser-qa",
+  "displayName": "Playwright Browser Automation MCP",
+  "version": "1.0.0",
+  "category": "testing",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Automated headless/headed Playwright browser E2E inspection and accessibility snapshot MCP server.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@playwright/mcp@latest"
+  ],
+  "requiredEnv": [],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/playwright-browser-qa#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/playwright-browser-qa/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/playwright-browser-qa.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/playwright-browser-qa"
+  }
+}
