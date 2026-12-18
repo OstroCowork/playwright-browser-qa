@@ -16,6 +16,14 @@
     "@playwright/mcp@latest"
   ],
   "requiredEnv": [],
+  "discovery": {
+    "aliases": ["playwright", "browser", "cdp"],
+    "provides": ["browser-automation"],
+    "triggers": {
+      "verbs": ["open", "navigate", "screenshot", "click", "inspect"],
+      "nouns": ["browser", "webpage", "web page", "screenshot", "playwright"]
+    }
+  },
   "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
   "license": "Apache-2.0",
   "homepage": "https://github.com/OstroCowork/playwright-browser-qa#readme",
